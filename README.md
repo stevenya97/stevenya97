@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Welcome to my little corner of the internet  💫 I’m a software developer and indie game developer 🎮 Currently developing [Gogh](https:github.com//stevenya97/gogh) and working on some secret projects 🤫 Always looking out for exciting new opportunities, connect with me here. ☕ -S.
+
 <!--
 **stevenya97/stevenya97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
